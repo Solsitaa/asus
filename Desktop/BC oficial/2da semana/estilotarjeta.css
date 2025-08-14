@@ -1,0 +1,64 @@
+css> estilotarjeta.css
+body{
+
+}
+
+.caja-azul{
+    background-color: lightpink;
+    border-top: 15px;
+    width: 1000px;
+    height: 80px;
+    border-top: lightpink solid ;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.foto{
+    
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    position: relative;
+    top: -30px;
+    left: 35px;
+    border-color: beige;
+    border-width: 5px;
+    border-style: solid;
+}
+.negrita{
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left:10px ;
+}
+.caja-blanca{
+    text-align: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: beige;
+    width: 1000px;
+    height: 300px;
+    color: black;
+    font-size: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    border-bottom:  beige solid;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+h2,h3{
+    color: gray;
+}
+h1, h2{
+    line-height: 10px;
+}
+h2, h2, h3, button{
+    margin-left: 10px;
+}
+h3{
+    line-height: 5px;
+}
+button{
+    height: 20px;
+    width: 70px;
+    font-size: 10px;
+    margin-bottom: 20px;
+}

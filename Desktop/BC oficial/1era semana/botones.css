@@ -1,0 +1,18 @@
+css> #botones.css
+body {
+    font-family: Arial, sans-serif;
+}
+.titulo {
+    font-size: 30px;
+    text-align: center;
+    color: red;
+}
+.caja1{
+    border-radius:15px ;
+}
+.caja2{
+    border-radius:20px ;
+}
+.caja3{
+    border-radius:25px ;
+}

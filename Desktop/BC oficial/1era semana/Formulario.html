@@ -1,0 +1,72 @@
+<doctype html>
+<html>
+    <head>
+        <title> Formulario de registro </title>
+        <meta charset="UTF-8">
+        <link href="./estilos formulario.css" rel="stylesheet" type="text/css"> <!-- Enlazamos el archivo CSS para estilos -->
+        </head>
+    <body>
+        <h1 id=titulo>¡Bienvenido y únete a nuestra comunidad!</h1>
+<form class="formulario">
+    <div>
+        <label for="Nombre">Nombre: </label>
+        <input type="text" id="Nombre">     
+    </div>
+    <div>
+        <label for="Apellido">Apellido: </label>
+        <input type="text" id="Apellido">
+    </div>
+    <div>
+        <label for="Correo">Correo eléctronico: </label>
+        <input type="email" id="Correo">
+    </div>
+    <div>
+        <label for="Contraseña">Contraseña: </label>
+        <input type="password" id="Contraseña">
+    </div>
+    <div>
+        <label for="ConfirmarContraseña">Confirmar contraseña: </label>
+        <input type="password" id="ConfirmarContraseña">
+    </div>
+    <div>
+        <label for="FechaNacimiento">Fecha de nacimiento: </label>
+        <input type="date" id="FechaNacimiento">
+    </div>
+        <h3>Seleccionar género: </h3>
+        <div>
+         <label for="Genero" class="genero">Masculino </label> </label>
+            <input type="radio" id="Masculino" name="Genero">
+ </div>
+ <div>
+    <label for="Femenino" class="genero">Femenino </label>
+    <input type="radio" id="Femenino" name="Genero">
+
+ </div>
+ <div>
+    <label for="Otro" class="genero" >Otro </label>
+    <input type="radio" id="Otro" name="Genero">
+ </div>
+ <div>
+    <input type="checkbox" id="Terminos" name="Terminos">       
+    <label for="Terminos">Suscribete a nuestro boletín de noticias!</label>
+ </div>
+ <div>
+    <h3>Dános una pequeña descripción sobre ti</h3> 
+    <textarea id="area" placeholder="¿Qué te define?"></textarea>
+
+     </div>
+    <div>
+        <label for="intereses">Intereses </label></div>
+        <div>
+        <select id="intereses" multiple>
+            <option value="Valorant">Valorant </option><!--esto es para elegir en forma de lista despegable-->
+            <option value="Lol">League of legends</option>
+            <option value="stardew">Stardew Valley</option>
+        </select>
+    </form>
+   <div> <buttom>
+        <input type="submit" value="Registrarse">
+    </buttom>
+</div>
+    </body>
+</html>

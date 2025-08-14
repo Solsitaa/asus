@@ -1,0 +1,42 @@
+css> box.style.css
+body {
+    position: relative;
+
+}
+.titulo1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    color: #f30ea6;
+    text-align: center;
+    overflow: auto;
+
+}
+.caja1{
+    font-style: italic;
+    text-decoration: underline;/* Estilo de texto*/
+    text-align: center;
+    background-color: rebeccapurple;
+    color: white;
+    height: 50px;
+    width: 250px;
+    border-radius: 15px; /* Bordes redondeados */
+    margin: 40px;
+}
+.caja2{
+    text-align: center;
+    background-color: lightcoral;
+    color: white;
+    height: 50px;
+    width: 250px;
+    border-style: dotted; /* Estilo de borde */
+    margin: 40px;
+}
+.caja3{
+    text-align: center;
+    background-color: lightgreen;
+    color: white;
+    height: 50px;
+    width: 250px;
+    border-style: double; /* Colapsar bordes */
+
+}

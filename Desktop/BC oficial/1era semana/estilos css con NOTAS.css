@@ -1,0 +1,32 @@
+css> #estilos.css
+li{ 
+    color: blueviolet;
+}
+td{
+    background-color: lightblue;
+}
+#id{
+    background-color: lightpink;/* Color de fondo */
+    font-style: italic  /* Estilo de fuente */;
+
+}
+.class{
+    color:darkorchid
+    font.family: Arial, sans-serif; /*<!-- Tipo de letra -->*/
+    text-align: center; /*<!-- Alineación del texto -->*/
+    font-weight: bold; /*<!-- Negrita -->*/
+    height: 50px; /*<!-- Altura de la celda -->*/
+    width: 100px; /*<!-- Ancho de la celda -->*/
+}
+.tamañoletra{
+    font-size: 20px; </*!-- Tamaño de letra -->*/
+    margin-top: 20px; /*<!-- Margen superior -->*/
+    margin-bottom: 20px; /*<!-- Margen inferior -->*/   
+    margin: 10px 20px; /*<!-- Margen superior e inferior, margen izquierdo y derecho -->*/
+    padding: 10px; /*<!-- Espacio interno -->*/
+    margin: 10px 20px 30px 40px; /*<!-- Margen superior, derecho, inferior e izquierdo -->*/
+    border: 2px solid black; /*<!-- Borde de la celda -->*/
+    border-radius: 10px; /*<!-- Bordes redondeados -->*/
+    border-color: red; /*<!-- Color del borde -->*/
+    border: 2px solid red /*<!-- Borde de la celda -->*/
+}

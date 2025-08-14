@@ -1,0 +1,229 @@
+css> estilotarjeta.css
+body{
+
+}
+
+.caja-azul{
+    background-color: lightpink;
+    border-top: 15px;
+    width: 1000px;
+    height: 80px;
+    border-top: lightpink solid ;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.foto{
+    
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    position: relative;
+    top: -30px;
+    left: 35px;
+    border-color: beige;
+    border-width: 5px;
+    border-style: solid;
+}
+.negrita{
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left:10px ;
+}
+.ultima-caja h1{
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+.caja-blanca{
+    text-align: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: beige;
+    width: 1000px;
+    height: 300px;
+    color: black;
+    font-size: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    border-bottom:  beige solid;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+h2,h3{
+    color: gray;
+}
+h1, h2{
+    line-height: 10px;
+}
+h2, h2, h3, button{
+    margin-left: 10px;
+}
+h3{
+    line-height: 5px;
+}
+button{
+    height: 20px;
+    width: 70px;
+    font-size: 10px;
+    margin-bottom: 20px;
+}
+.barranav{
+    background-color: gray;
+    padding: 10px;
+    height: 40px;
+    width: 1400px;
+    color: white;
+    display: flex;
+    flex-direction: row;/* este espacio es para que se ponga todo en horizontal*/
+    font-family: Arial, Helvetica, sans-serif ;
+    gap: 10px;
+    font-size: 18px;
+    list-style-type: none;
+    align-items: center;
+    justify-content: flex-end;
+}
+.mover{
+    display:flex;
+    margin-right: auto;
+    font-weight: bolder;
+}
+.boton-azul{
+
+    position: relative;
+    font-size: 12px;
+    top: 10px;
+    height: 25px;
+    width: 90px;
+    background-color: skyblue;
+    color: white;
+    display: flex;
+    border-style: none;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer; /* para clickear el boton, ya que no sé qué comando me está tapando el click del boton :C */
+
+}
+.solicitudes{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    height: 150px;
+    width: 350px;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: white ;
+    color: black;
+    padding-left: 5px;
+    position: relative;
+    bottom: 385px;
+    left: 1030px;
+    border: 1px outset
+}
+.solicitudes h1{
+    font-size: 20px;
+}
+.solicitudes p{
+    margin-top:  0px;
+    margin-bottom: 0px;
+    line-height: 12px;
+    position: relative;
+    left: 50px;
+    bottom: 28px
+
+}
+.botones-solicitudes{
+    display: flex;
+    position: relative;
+    bottom: 490px;
+    left: 1250px;
+    flex-direction: row;
+    
+}
+.botones-solicitudes2{
+    display: flex;
+    position: relative;
+    bottom: 495px;
+    left: 1250px;
+    flex-direction: row;
+    
+}
+.aceptar1, .rechazar1, .aceptar2, .rechazar2{
+    background-color: white;
+    border-radius: 50%;
+    border-color: red;
+    padding: 0px;
+    height: 40px;
+    width: 40px;
+}
+
+.Conexiones{
+    display: flex;
+    align-items: center;
+    height: 500px;
+    width: 300px;
+    line-height: 1px;
+    
+
+}
+.alinear h1{
+    font-size:20px;
+    font-weight: bold;
+}
+
+.foto1, .foto2{
+    width: 35px;
+    border: 2px solid black;
+    border-radius: 0%;
+
+}
+
+.alinear{
+    padding-left: 5px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    height: 350px;
+    width: 350px;
+    position: relative;
+    left: 1030px;
+    bottom: 485px;
+    border: 1px outset;
+    
+
+}
+.alinear p{
+    display: flex;
+    justify-content: flex-start;
+    font-size: 15px;
+    position: relative;
+    top:20px;
+    left: 55px;
+    line-height: 1.1px;
+    margin: 2px;
+}
+.alinear img{
+    height: 43px;
+    width: 43px;
+    border-radius: 50%;
+    border: 1px solid black;
+    position: relative;
+    
+    left: 5px
+
+}
+.ultima-caja{
+    height: 200px;
+    width: 990px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    position: relative;
+    bottom: 600px;
+    border-radius: 10px;
+    background-color: beige;
+    padding: 5px;
+}
+.ultima-caja p{
+    color:gray
+}
